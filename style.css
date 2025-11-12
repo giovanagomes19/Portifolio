@@ -1,0 +1,651 @@
+:root {
+    --bg-color: #7D7D7D;
+    --text-color: white;
+    --accent-color: #FFB9B9;
+    --card-bg: #FFB9B9;
+    --border-color: #FFB9B9;
+}
+
+[data-theme="light"] {
+    --bg-color: #f5f5f5;
+    --text-color: #333;
+    --accent-color: #FFB9B9;
+    --card-bg: #FFB9B9;
+    --border-color: #FFB9B9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+header{
+    width: 90%;
+    height: 5vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+  }
+  
+
+  .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  
+ 
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  input:checked + .slider {
+    background-color: #FFB9B9;
+  }
+  
+  input:focus + .slider {
+    box-shadow: 0 0 1px #FFB9B9;
+  }
+  
+  input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+  }
+  
+ 
+  .slider.round {
+    border-radius: 34px;
+  }
+  
+  .slider.round:before {
+    border-radius: 50%;
+  }
+
+body{
+    background-color: var(--bg-color);
+    transition: background-color 0.3s ease;
+}
+
+#cabecalho{
+    font-size: 15px;
+    display: flex;
+    gap: 20px;
+   
+    
+}
+
+#inicio, #sobre, #projetos, #contato, #habilidades{
+    color: var(--text-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+#inicio:hover, #sobre:hover, #projetos:hover, #contato:hover, #habilidades:hover{
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
+#textPrazer{
+    color: var(--text-color);
+    font-size: 50px;
+    font-weight: 550;
+    line-height: 60px;
+    margin-top: 40px;
+}
+
+#GiovanaGomes{
+    color: var(--accent-color);
+}
+
+#apresentacao{
+    display: flex;
+    justify-content: space-around;
+    width: 80%;
+    height: 50vh;
+    margin: auto;
+    margin-top: 10%;
+}
+#textApresentacao{
+    display: flex;
+    flex-direction: column;
+    
+}
+#minhaFoto{
+    width: 300px;
+    height: 350px;
+    border-radius: 18px;
+    background-color: var(--card-bg);
+    box-shadow: 0 12px 24px rgba(255, 185, 185, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#minhaFoto>img{
+    border-radius: 10px;
+    width: 90%;
+    height: 90%;
+    object-fit: cover;
+}
+
+#botaoSaibaMais{
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    border-radius: 5px;
+    width: 170px;
+    height: 35px;
+    border: none;
+    margin-top: 20px;
+    margin-left: 90px;
+}
+
+#botaoSaibaMais:hover {
+transform: scale(1.05 );
+transition: 0.5S;
+}
+
+#textHabilidades{
+    color: var(--accent-color);
+    font-weight: 600;
+    font-size: 40px;
+    margin: auto;
+}
+
+#divHabilidades{
+    display: flex;
+    justify-content: center ;
+    width: 100%;
+    margin-top: 100px
+}
+
+.card{
+    width: 227px;
+    height: 201px;
+    background-color: var(--card-bg);
+    margin-bottom: 50px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.05);
+    cursor: pointer;
+    box-shadow: 0 12px 24px rgba(255, 185, 185, 0.3);
+}
+
+#cardHabilidades{
+    display: flex;
+    width: 60%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: auto;
+    gap: 30px;
+    margin-top: 80px;
+
+}
+
+#cardsHabilidadesP{
+    display: flex;
+    width: 70%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: auto;
+    gap: 30px;
+    margin-top: 80px;
+
+}
+
+#textHpessoais{
+    color: var(--accent-color);
+    font-weight: 600;
+    font-size: 40px;
+    margin: auto;
+}
+
+#divHPessoais{
+    display: flex;
+    justify-content: center ;
+    width: 100%;
+    margin-top: 100px
+}
+
+.cardHpessoais{
+    width: 388px;
+    height: 233px;
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    margin-bottom: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.cardHpessoais:hover{
+    transform: translateY(-10px) scale(1.05);
+    border: 2px solid var(--accent-color);
+    cursor: pointer;
+    background-color: transparent;
+    box-shadow: 0 12px 24px rgba(255, 185, 185, 0.3);
+}
+
+#Rodape{
+    height: 5vh;
+    width: 90%;
+    border-top: 1px solid var(--text-color);
+    margin: auto;
+    margin-top: 20px;
+}
+
+#textRodape{
+    color: var(--accent-color);
+    font-size: 15px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+#Simulado
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+/* RESPONSIVIDADE */
+
+/* Desktop (1200px+) */
+@media (min-width: 1200px) {
+    #textPrazer {
+        font-size: 60px;
+        line-height: 70px;
+    }
+    
+    #cardHabilidades {
+        width: 70%;
+        gap: 40px;
+    }
+    
+    .card {
+        width: 250px;
+        height: 220px;
+    }
+}
+
+/* Notebook/Laptop (768px - 1199px) */
+@media (max-width: 1199px) and (min-width: 768px) {
+    #textPrazer {
+        font-size: 45px;
+        line-height: 55px;
+    }
+    
+    #apresentacao {
+        width: 90%;
+        margin-top: 8%;
+    }
+    
+    #minhaFoto {
+        width: 350px;
+        height: 300px;
+    }
+    
+    #cardHabilidades {
+        width: 80%;
+        gap: 25px;
+    }
+    
+    .card {
+        width: 200px;
+        height: 180px;
+    }
+    
+    .cardHpessoais {
+        width: 320px;
+        height: 200px;
+    }
+}
+
+/* Tablet (481px - 767px) */
+@media (max-width: 767px) and (min-width: 481px) {
+    .hamburger {
+        display: flex;
+    }
+    
+    header {
+        width: 95%;
+        height: 6vh;
+        position: relative;
+    }
+    
+    #cabecalho {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--bg-color);
+        flex-direction: column;
+        padding: 15px;
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
+        transform: translateY(-100%);
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+        z-index: 1000;
+    }
+    
+    #cabecalho.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    #cabecalho a {
+        padding: 8px 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    #cabecalho a:last-child {
+        border-bottom: none;
+    }
+    
+    #cabecalho {
+        font-size: 14px;
+        gap: 15px;
+    }
+    
+    #textPrazer {
+        font-size: 35px;
+        line-height: 45px;
+        text-align: center;
+    }
+    
+    #apresentacao {
+        flex-direction: column;
+        align-items: center;
+        width: 95%;
+        height: auto;
+        margin-top: 5%;
+        gap: 30px;
+    }
+    
+    #textApresentacao {
+        align-items: center;
+        order: 2;
+    }
+    
+    #minhaFoto {
+        width: 280px;
+        height: 250px;
+        order: 1;
+    }
+    
+    #botaoSaibaMais {
+        margin-left: 0;
+        width: 200px;
+        height: 40px;
+    }
+    
+    #textHabilidades, #textHpessoais {
+        font-size: 32px;
+    }
+    
+    #cardHabilidades {
+        width: 90%;
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    .card {
+        width: 150px;
+        height: 130px;
+    }
+    
+    #cardsHabilidadesP {
+        width: 90%;
+        justify-content: center;
+    }
+    
+    .cardHpessoais {
+        width: 280px;
+        height: 180px;
+    }
+    
+    #Simulado {
+        font-size: 18px;
+    }
+    
+    #textRodape {
+        font-size: 12px;
+        text-align: center;
+    }
+}
+
+/* MENU HAMBÚRGUER */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 4px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: var(--text-color);
+    transition: 0.3s;
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* Mobile (até 480px) */
+@media (max-width: 480px) {
+    .hamburger {
+        display: flex;
+    }
+    
+    header {
+        width: 95%;
+        height: 7vh;
+        position: relative;
+    }
+    
+    #cabecalho {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--bg-color);
+        flex-direction: column;
+        padding: 20px;
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
+        transform: translateY(-100%);
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+        z-index: 1000;
+    }
+    
+    #cabecalho.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    #cabecalho a {
+        padding: 10px 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    #cabecalho a:last-child {
+        border-bottom: none;
+    }
+    
+    .switch {
+        width: 50px;
+        height: 28px;
+    }
+    
+    .slider:before {
+        height: 22px;
+        width: 22px;
+    }
+    
+    input:checked + .slider:before {
+        transform: translateX(22px);
+    }
+    
+    #cabecalho {
+        font-size: 12px;
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    #textPrazer {
+        font-size: 28px;
+        line-height: 35px;
+        text-align: center;
+        margin-top: 20px;
+    }
+    
+    #apresentacao {
+        flex-direction: column;
+        align-items: center;
+        width: 95%;
+        height: auto;
+        margin-top: 3%;
+        gap: 20px;
+    }
+    
+    #textApresentacao {
+        align-items: center;
+        order: 2;
+    }
+    
+    #minhaFoto {
+        width: 220px;
+        height: 200px;
+        order: 1;
+    }
+    
+    #botaoSaibaMais {
+        margin-left: 0;
+        width: 180px;
+        height: 35px;
+        font-size: 14px;
+    }
+    
+    #textHabilidades, #textHpessoais {
+        font-size: 24px;
+        text-align: center;
+    }
+    
+    #divHabilidades, #divHPessoais {
+        margin-top: 50px;
+    }
+    
+    #cardHabilidades {
+        width: 95%;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 40px;
+    }
+    
+    .card {
+        width: 120px;
+        height: 110px;
+    }
+    
+    .card img {
+        max-width: 60px;
+        max-height: 60px;
+    }
+    
+    #cardsHabilidadesP {
+        width: 95%;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 40px;
+    }
+    
+    .cardHpessoais {
+        width: 250px;
+        height: 150px;
+    }
+    
+    #Simulado {
+        font-size: 16px;
+        text-align: center;
+        padding: 10px;
+    }
+    
+    #Rodape {
+        margin-top: 40px;
+        height: auto;
+        padding: 15px 0;
+    }
+    
+    #textRodape {
+        font-size: 10px;
+        text-align: center;
+        line-height: 1.4;
+        padding: 0 10px;
+    }
+    
+    #textRodape a {
+        color: var(--accent-color);
+        text-decoration: none;
+    }
+}

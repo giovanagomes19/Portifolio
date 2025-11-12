@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="pag1" >
+        <header>
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider round"></span>
+              </label>
+            
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+              <div id="cabecalho" >
+                <a id="inicio" href="index.html">Início</a>
+                <a id="sobre" href="sobre.html">Sobre</a>
+                <a id="projetos" href="projetos.html">Projetos</a>
+                <a id="contato" href="contato.html">Contato</a>
+            </div>
+        </header>
+        <div id="apresentacao" >
+            <div id="textApresentacao">
+                <h1 id="textPrazer" >Prazer, sou <br> <div id="GiovanaGomes" >Giovana Gomes</div>Programadora</h1>
+                <a href="sobre.html"><button id="botaoSaibaMais" >  Saiba mais sobre mim</button></a>
+                
+                
+            </div>
+           <div id="minhaFoto" > <img src="unnamed (2).jpg" alt=""> </div>
+            
+        </div>
+        <div id="divHabilidades" >
+            <p id="textHabilidades" >Habilidades Técnicas</p>
+
+        </div>
+
+        <div id="cardHabilidades" >
+            <div class="card" ><img src="csharp-tutorials-fernando-santana-removebg-preview 1.png" alt=""> </div>
+            <div class="card" ><img src="css-3-removebg-preview 1.png" alt=""></div>
+            <div class="card" ><img src="html-5-removebg-preview 1.png" alt=""></div>
+            <div class="card" ><img src="1_FEvZIQaiXEQmH1Hv-36PYQ-removebg-preview 1.png" alt=""></div>
+            <div class="card" ><img src="microsoft-word-mobile-apps-icon-free-png-removebg-preview 1.png" alt=""></div>
+            <div class="card" ><img src="microsoft-excel-icon-logo-symbol-free-png-removebg-preview 1.png" alt=""></div>
+            <div class="card" ><img src="85f69649-5387-44c2-ba45-81ae13812e36-cover-removebg-preview 1.png" alt=""></div>
+            <div class="card" ><img src="250be274-d559-403a-8afb-f861ece2d903-removebg-preview 1.png" alt=""></div>
+        </div>
+    </div>
+
+    <div id="divHPessoais" >
+        <p id="textHpessoais" >Habilidades Pessoais</p>
+
+    </div>
+
+    <div id="cardsHabilidadesP" >
+        <div class="cardHpessoais" > 
+            <p id="Simulado">Atenção aos detalhes</p>
+        </div>
+        <div class="cardHpessoais" >
+            <p id="Simulado">Trabalho em equipe </p>
+        </div>
+        <div class="cardHpessoais" > 
+            <p id="Simulado">Boa comunicação</p>
+        </div>
+        <div class="cardHpessoais" >
+            <p id="Simulado">Raciocínio lógico</p>
+        </div>
+        <div class="cardHpessoais" >
+            <p id="Simulado">Resolução de problemas</p>
+        </div>
+        <div class="cardHpessoais" >
+            <p id="Simulado">Responsabilidade</p>
+        </div>
+    </div>
+
+    <div id="Rodape">
+        <p id="textRodape" >© 2025 Giovana Gomes Godoi De Oliveira. Todos os direitos reservados. / gi.godoioliveira@gmail.com - 31 99160-0672</p>
+    </div>
+    <script src="darkmode.js"></script>
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('cabecalho');
+            const hamburger = document.querySelector('.hamburger');
+            menu.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
